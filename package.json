@@ -1,0 +1,24 @@
+{
+  "name": "ajs-nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/MaksPinch/ajs-nodejs#readme",
+  "bugs": {
+    "url": "https://github.com/MaksPinch/ajs-nodejs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaksPinch/ajs-nodejs.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@makspinch/ajs": "^1.0.0"
+  }
+}
